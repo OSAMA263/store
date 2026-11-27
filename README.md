@@ -1,9 +1,49 @@
-https://osama263.github.io/store/
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# store
 
-Currently, two official plugins are available:
+an online shopping experience built with react.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+this project is a front-end e-commerce website where users can explore products, add items to their cart, manage their wishlist, and go through a simple shopping experience.
+
+**[live demo](https://osama263.github.io/store/)**
+
+---
+
+## features
+
+- browse and explore products
+- add and remove items from the shopping cart
+- manage a personal wishlist
+- product details and shopping interface
+- responsive design for different screen sizes
+- live updated data using dashboard
+
+## built with
+
+- react
+- javascript
+- vite
+- tailwind css
+- chakra ui
+
+## getting started
+
+to run the project locally:
+
+```bash
+git clone https://github.com/OSAMA263/store.git
+
+cd store
+
+npm install
+
+npm run dev
+```
+
+## a little about the project
+
+i built this project to explore the e-commerce experience from the front-end side, work with dynamic product data, and build interactive features like cart management and wishlists.
+
+---
+
+built by [osama khaled](https://github.com/OSAMA263)
